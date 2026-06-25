@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nitin Rajgor — Java Developer & Full-Stack Engineer</title>
+<meta name="description" content="Nitin Rajgor — M.Sc. CS student, Java developer & full-stack engineer based in Bengaluru. Building things with Spring Boot, Python, and React." />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%2338bdf8'/></svg>" />
+</head>
+<body>
+
+<!-- ============== CUSTOM CURSOR ============== -->
+<div class="cursor"></div>
+<div class="cursor-dot"></div>
+
+<!-- ============== LOADER ============== -->
+<div class="loader">
+  <div class="loader__label">
+    <span>●</span>
+    <span>Initializing portfolio</span>
+  </div>
+  <div class="loader__num">N · R</div>
+  <div class="loader__bar"></div>
+  <div class="loader__label" style="color: var(--fg-mute)">
+    <span>v 2026.06</span>
+    <span>·</span>
+    <span>Bengaluru, IN</span>
+  </div>
+</div>
+
+<!-- ============== NAVBAR ============== -->
+<nav class="nav">
+  <div class="nav__logo">
+    <span class="dot"></span>
+    <span>NITIN_RAJGOR</span>
+  </div>
+  <ul class="nav__links">
+    <li><a href="#hero">Index</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#career">Career</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav__time" id="clock">--:--:-- IST</div>
+  <div class="theme-toggle-wrap">
+    <span id="theme-label">DARK</span>
+    <button class="theme-toggle hoverable" id="theme-toggle" aria-label="Toggle theme"></button>
+  </div>
+</nav>
+
+<!-- ============== HERO ============== -->
+<header class="hero" id="hero">
+  <div class="hero__scene" id="hero-scene"></div>
+
+  <div class="hero__top">
+    <div class="hero__greet reveal">
+      Hello, I'm a developer building <em>thoughtful software</em> at the intersection of Java, Python &amp; the web.
+    </div>
+    <div class="hero__meta reveal">
+      <div><span>PORTFOLIO</span> / 2026 © </div>
+      <div>BASED IN <span>BENGALURU, IN</span></div>
+      <div>STATUS — <span style="color: var(--accent)">● OPEN TO WORK</span></div>
+    </div>
+  </div>
+
+  <h1 class="hero__name">
+    <div class="row">
+      <span class="word">NITIN</span>
+      <span class="badge hoverable">Java Developer</span>
+    </div>
+    <div class="row">
+      <span class="word outline">RAJ</span><span class="word ital">gor.</span>
+    </div>
+  </h1>
+
+  <div class="hero__bottom">
+    <div class="hero__role reveal">
+      <span class="role-tag">— Currently</span>
+      M.Sc. Computer Science &amp; IT student at Jain University, interning at Innovexis,
+      and shipping full-stack projects in Spring Boot, Flask &amp; React.
+    </div>
+    <div class="hero__scroll">
+      <span>scroll</span>
+      <span class="line"></span>
+      <span>↓</span>
+    </div>
+  </div>
+</header>
+
+<!-- ============== ABOUT ============== -->
+<section class="about" id="about">
+  <div class="section-label reveal"><span class="section-num">[01]</span> About</div>
+  <div class="about__grid">
+    <h2 class="about__head reveal">
+      A developer who likes <span class="em">building, breaking</span> and shipping the in-between.
+    </h2>
+    <div class="about__body reveal-stagger">
+      <p>
+        I'm <strong>Nitin Rajgor</strong> — currently pursuing my M.Sc. in Computer Science &amp; Information Technology
+        at <strong>Jain University, Bengaluru</strong> (2025–2027).
+      </p>
+      <p>
+        I'm interning at <strong>Innovexis</strong> on web development, and actively looking for Java Developer
+        roles &amp; software-development internships where I can ship real product, not slides.
+      </p>
+      <p>
+        I co-authored a research paper on <strong>Predictive Smart Toll Pricing</strong> (published in
+        IRE Journals) — and outside of work I build full-stack projects spanning e-commerce, education,
+        analytics and even blockchain-based voting.
+      </p>
+    </div>
+  </div>
+
+  <div class="about__stats reveal-stagger">
+    <div class="about__stat">
+      <div class="num">5<sup>+</sup></div>
+      <div class="lbl">Full-stack projects</div>
+    </div>
+    <div class="about__stat">
+      <div class="num">1</div>
+      <div class="lbl">Published paper</div>
+    </div>
+    <div class="about__stat">
+      <div class="num">9</div>
+      <div class="lbl">Core technologies</div>
+    </div>
+    <div class="about__stat">
+      <div class="num">2027</div>
+      <div class="lbl">M.Sc. graduation</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== WHAT I DO ============== -->
+<section class="whatido" id="whatido">
+  <div class="section-label reveal"><span class="section-num">[02]</span> What I Do</div>
+  <h2 class="about__head reveal" style="margin-bottom: 80px; max-width: 900px;">
+    Three things I keep <span class="em">coming back to</span> — and try to get a little better at each project.
+  </h2>
+
+  <div class="whatido__list">
+    <article class="whatido__item hoverable reveal">
+      <div class="whatido__num">/01</div>
+      <h3 class="whatido__title">Backend &amp; <span class="ital">Java</span></h3>
+      <p class="whatido__desc">
+        Designing REST APIs, handling auth flows, and structuring data layers
+        with Spring Boot, JWT and MySQL. Clean services, clear boundaries.
+      </p>
+      <div class="whatido__tags">
+        <span>Java</span><span>Spring Boot</span><span>JWT</span><span>MySQL</span>
+      </div>
+    </article>
+
+    <article class="whatido__item hoverable reveal">
+      <div class="whatido__num">/02</div>
+      <h3 class="whatido__title">Full-Stack <span class="ital">apps</span></h3>
+      <p class="whatido__desc">
+        Wiring React/TypeScript frontends to Python (Flask) or Java backends —
+        dashboards, portals, e-commerce flows, all the way to deploy.
+      </p>
+      <div class="whatido__tags">
+        <span>React</span><span>TypeScript</span><span>Flask</span><span>REST</span>
+      </div>
+    </article>
+
+    <article class="whatido__item hoverable reveal">
+      <div class="whatido__num">/03</div>
+      <h3 class="whatido__title">Applied <span class="ital">research</span></h3>
+      <p class="whatido__desc">
+        Computer vision, predictive systems and Web3 experiments — published work
+        on smart toll pricing, plus projects in face-recognition attendance &amp;
+        blockchain voting.
+      </p>
+      <div class="whatido__tags">
+        <span>OpenCV</span><span>Streamlit</span><span>Web3</span><span>Solidity</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============== TECH STACK ============== -->
+<section class="techstack" id="techstack">
+  <div class="section-label techstack__label reveal"><span class="section-num">[03]</span> Tech Stack</div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span class="marquee__item">Java</span>
+      <span class="marquee__item outline">Spring Boot</span>
+      <span class="marquee__item">Python</span>
+      <span class="marquee__item outline">React</span>
+      <span class="marquee__item">MySQL</span>
+      <span class="marquee__item outline">JavaScript</span>
+      <span class="marquee__item">HTML 5</span>
+      <span class="marquee__item outline">CSS 3</span>
+      <span class="marquee__item">Git</span>
+      <!-- duplicate for seamless loop -->
+      <span class="marquee__item">Java</span>
+      <span class="marquee__item outline">Spring Boot</span>
+      <span class="marquee__item">Python</span>
+      <span class="marquee__item outline">React</span>
+      <span class="marquee__item">MySQL</span>
+      <span class="marquee__item outline">JavaScript</span>
+      <span class="marquee__item">HTML 5</span>
+      <span class="marquee__item outline">CSS 3</span>
+      <span class="marquee__item">Git</span>
+    </div>
+  </div>
+
+  <div class="marquee reverse" aria-hidden="true">
+    <div class="marquee__track">
+      <span class="marquee__item outline">Flask</span>
+      <span class="marquee__item">TypeScript</span>
+      <span class="marquee__item outline">REST APIs</span>
+      <span class="marquee__item">JWT Auth</span>
+      <span class="marquee__item outline">Streamlit</span>
+      <span class="marquee__item">OpenCV</span>
+      <span class="marquee__item outline">Web3</span>
+      <span class="marquee__item">MetaMask</span>
+      <span class="marquee__item outline">Solidity</span>
+      <span class="marquee__item outline">Flask</span>
+      <span class="marquee__item">TypeScript</span>
+      <span class="marquee__item outline">REST APIs</span>
+      <span class="marquee__item">JWT Auth</span>
+      <span class="marquee__item outline">Streamlit</span>
+      <span class="marquee__item">OpenCV</span>
+      <span class="marquee__item outline">Web3</span>
+      <span class="marquee__item">MetaMask</span>
+      <span class="marquee__item outline">Solidity</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CAREER ============== -->
+<section class="career" id="career">
+  <div class="section-label reveal"><span class="section-num">[04]</span> Career &amp; Education</div>
+
+  <div class="career__grid">
+    <div class="career__head reveal">
+      <h2>My <span class="ital">journey</span> so&nbsp;far.</h2>
+      <p>
+        A short timeline of education, internships and the research work
+        that shapes how I build today.
+      </p>
+    </div>
+
+    <div class="career__list reveal-stagger">
+      <article class="career__item">
+        <div class="career__year">2025 — 2027</div>
+        <div>
+          <div class="career__role">M.Sc. Computer Science &amp; IT</div>
+          <div class="career__org">Jain University, Bengaluru</div>
+          <p class="career__desc">
+            Currently pursuing my Master's in Computer Science &amp; Information Technology —
+            focusing on systems, applied AI/ML and full-stack engineering. Building projects
+            alongside coursework to stay close to real product.
+          </p>
+        </div>
+      </article>
+
+      <article class="career__item">
+        <div class="career__year">2026 — Present</div>
+        <div>
+          <div class="career__role">Web Development Intern</div>
+          <div class="career__org">Innovexis</div>
+          <p class="career__desc">
+            Building and maintaining web applications — shipping features end-to-end across
+            frontend &amp; backend, learning how a real engineering team operates.
+          </p>
+        </div>
+      </article>
+
+      <article class="career__item">
+        <div class="career__year">2025</div>
+        <div>
+          <div class="career__role">Published Researcher</div>
+          <div class="career__org">IRE Journals — Predictive Smart Toll Pricing</div>
+          <p class="career__desc">
+            Co-authored a research paper on <em>Predictive Smart Toll Pricing</em> — exploring
+            how machine learning can be applied to dynamic, traffic-aware toll systems for
+            highways and smart-city infrastructure.
+          </p>
+        </div>
+      </article>
+
+      <article class="career__item">
+        <div class="career__year">Ongoing</div>
+        <div>
+          <div class="career__role">Open to Java Developer Roles</div>
+          <div class="career__org">Fresher · Internships · Full-time</div>
+          <p class="career__desc">
+            Actively interviewing for Java Developer (Fresher) positions and software
+            development internships. Strong on Spring Boot, REST APIs, data layers and
+            full-stack delivery — happy to chat.
+          </p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============== WORK ============== -->
+<section class="work" id="work">
+  <div class="work__head">
+    <h2 class="work__title reveal">
+      Selected <span class="ital">work.</span>
+    </h2>
+    <div class="work__count reveal">[ 05 PROJECTS · ALL OPEN-SOURCE ]</div>
+  </div>
+
+  <div class="work__list">
+    <a class="work__item hoverable reveal" href="https://github.com/Nitinrajgor07/aureum-luxury-" target="_blank" rel="noopener">
+      <div class="work__num">01</div>
+      <div class="work__name">Aureum <span class="ital">Luxury</span></div>
+      <div class="work__cat">E-Commerce / Full-Stack</div>
+      <div class="work__stack">React · TS · Spring Boot · JWT · MySQL</div>
+      <div class="work__arrow">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#f4f4f0" stroke-width="2">
+          <path d="M7 17 L17 7 M9 7 H17 V15"/>
+        </svg>
+      </div>
+      <div class="work__popup">
+        <div class="work__popup-title">E-Commerce · Full-Stack</div>
+        <div class="work__popup-desc">Premium luxury goods store with product catalog, cart, JWT-secured auth, and order management. Full Spring Boot REST backend wired to a React + TypeScript frontend.</div>
+        <div class="work__popup-tags"><span>React</span><span>Spring Boot</span><span>JWT</span><span>MySQL</span></div>
+      </div>
+    </a>
+
+    <a class="work__item hoverable reveal" href="https://github.com/Nitinrajgor07/student-academic-management-system" target="_blank" rel="noopener">
+      <div class="work__num">02</div>
+      <div class="work__name">Academic <span class="ital">Portal</span></div>
+      <div class="work__cat">EdTech / Web App</div>
+      <div class="work__stack">Flask · MySQL · HTML · Analytics</div>
+      <div class="work__arrow">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#f4f4f0" stroke-width="2">
+          <path d="M7 17 L17 7 M9 7 H17 V15"/>
+        </svg>
+      </div>
+      <div class="work__popup">
+        <div class="work__popup-title">EdTech · Web App</div>
+        <div class="work__popup-desc">Student academic management system — tracks grades, attendance and performance analytics. Flask backend with MySQL, role-based access for students and faculty.</div>
+        <div class="work__popup-tags"><span>Flask</span><span>MySQL</span><span>Analytics</span><span>HTML</span></div>
+      </div>
+    </a>
+
+    <a class="work__item hoverable reveal" href="https://github.com/Nitinrajgor07/stock-market-visualization" target="_blank" rel="noopener">
+      <div class="work__num">03</div>
+      <div class="work__name">Stock Market <span class="ital">Dashboard</span></div>
+      <div class="work__cat">Data Viz / Analytics</div>
+      <div class="work__stack">Python · Streamlit · AI Insights</div>
+      <div class="work__arrow">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#f4f4f0" stroke-width="2">
+          <path d="M7 17 L17 7 M9 7 H17 V15"/>
+        </svg>
+      </div>
+      <div class="work__popup">
+        <div class="work__popup-title">Data Viz · Analytics</div>
+        <div class="work__popup-desc">Real-time stock market visualization with interactive charts and AI-powered insights. Built with Python and Streamlit — live price tracking, trend analysis, and smart alerts.</div>
+        <div class="work__popup-tags"><span>Python</span><span>Streamlit</span><span>AI</span><span>Charts</span></div>
+      </div>
+    </a>
+
+    <a class="work__item hoverable reveal" href="https://github.com/Nitinrajgor07/online-voting-system" target="_blank" rel="noopener">
+      <div class="work__num">04</div>
+      <div class="work__name">Online <span class="ital">Voting</span></div>
+      <div class="work__cat">Blockchain / Web3</div>
+      <div class="work__stack">Solidity · MetaMask · Web3 · HTML</div>
+      <div class="work__arrow">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#f4f4f0" stroke-width="2">
+          <path d="M7 17 L17 7 M9 7 H17 V15"/>
+        </svg>
+      </div>
+      <div class="work__popup">
+        <div class="work__popup-title">Blockchain · Web3</div>
+        <div class="work__popup-desc">Decentralized voting system on Ethereum — tamper-proof ballot casting via MetaMask wallet. Smart contracts in Solidity ensure transparency and one-vote-per-wallet integrity.</div>
+        <div class="work__popup-tags"><span>Solidity</span><span>MetaMask</span><span>Web3</span><span>Ethereum</span></div>
+      </div>
+    </a>
+
+    <a class="work__item hoverable reveal" href="https://github.com/Nitinrajgor07/face-recognition-attendance-system" target="_blank" rel="noopener">
+      <div class="work__num">05</div>
+      <div class="work__name">Face-Recognition <span class="ital">Attendance</span></div>
+      <div class="work__cat">Computer Vision</div>
+      <div class="work__stack">Python · OpenCV · LBPH</div>
+      <div class="work__arrow">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#f4f4f0" stroke-width="2">
+          <path d="M7 17 L17 7 M9 7 H17 V15"/>
+        </svg>
+      </div>
+      <div class="work__popup">
+        <div class="work__popup-title">Computer Vision · AI</div>
+        <div class="work__popup-desc">Automated attendance system using face recognition — detects and identifies students via webcam using OpenCV and LBPH algorithm. Logs attendance to CSV with timestamp.</div>
+        <div class="work__popup-tags"><span>Python</span><span>OpenCV</span><span>LBPH</span><span>CV2</span></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- ============== CONTACT ============== -->
+<section class="contact" id="contact">
+  <div class="contact__inner">
+    <div class="contact__label reveal">[ 05 ] — Let's build something</div>
+    <h2 class="contact__mega reveal">
+      Got an <span class="ital">idea?</span><br/>
+      Let's <span class="ital">talk.</span>
+    </h2>
+    <a class="contact__mail hoverable reveal" href="mailto:rajgornitin2308@gmail.com">
+      <span class="ic">→</span>
+      rajgornitin2308@gmail.com
+    </a>
+    <div class="contact__socials reveal">
+      <a class="hoverable" href="https://www.linkedin.com/in/nitin-rajgor-754b30383" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="hoverable" href="https://github.com/Nitinrajgor07" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="hoverable" href="mailto:rajgornitin2308@gmail.com">Gmail ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer>
+  <div>© 2026 — NITIN RAJGOR · ALL RIGHTS RESERVED</div>
+  <div><span class="accent">●</span> DESIGNED &amp; BUILT IN BENGALURU</div>
+  <div>v 2026.06 · BUILT WITH THREE.JS</div>
+</footer>
+
+<!-- ============== SCRIPTS ============== -->
+<script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+<script src="scene.js"></script>
+<script src="animations.js"></script>
+</body>
+</html>
